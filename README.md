@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Israel374
 
-<!--
-**Israel374/Israel374** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · native Czech, fluent Spanish
 
-Here are some ideas to get you started:
+> Hi there! I'm a freelance developer. Coding in Elixir. Never far from blogging. Dutch & French speaker. 💡 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Python & Django` · `JavaScript` · `Python & FastAPI` · `Python & pandas` · `Go & PostgreSQL` · `Julia`
+
+### Interests
+
+- CSS
+- Linux
+
+### Spoken languages
+
+- Speaks Russian, French & a bit of Ukrainian
+
+### Quick intro
+
+- ⚡ Loves kayaking
+- 🌱 Learning Bulgarian and Russian
+- 🎯 Interested in CSS and Linux
+- 🔭 Currently building a parser for an obscure format
+
+### Beyond code
+
+- Enjoys history and cycling
+- Always up for a good book recommendation
+
+_Always happy to talk shop._
